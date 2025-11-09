@@ -1,0 +1,69 @@
+{
+  "games": [
+    {
+      "name": "Call of Duty: WWII",
+      "version": "v1.0",
+      "source": "SteamRip",
+      "description": "Shooter ambientado en la Segunda Guerra Mundial.",
+      "links": [
+        "https://tus_enlaces_aqui.com/ww2_part1",
+        "https://tus_enlaces_aqui.com/ww2_part2"
+      ]
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "version": "v1.0",
+      "source": "SteamRip",
+      "description": "Aventura épica en el Salvaje Oeste desarrollada por Rockstar Games.",
+      "links": [
+        "https://tus_enlaces_aqui.com/rdr2_part1",
+        "https://tus_enlaces_aqui.com/rdr2_part2"
+      ]
+    },
+    {
+      "name": "Mafia: Definitive Edition",
+      "version": "v1.0",
+      "source": "SteamRip",
+      "description": "Remake del clásico juego de crimen ambientado en los años 30.",
+      "links": [
+        "https://tus_enlaces_aqui.com/mafia1_part1"
+      ]
+    },
+    {
+      "name": "Mafia II: Definitive Edition",
+      "version": "v1.0",
+      "source": "SteamRip",
+      "description": "La historia de Vito Scaletta en una ciudad dominada por la mafia.",
+      "links": [
+        "https://tus_enlaces_aqui.com/mafia2_part1"
+      ]
+    },
+    {
+      "name": "Mafia III: Definitive Edition",
+      "version": "v1.0",
+      "source": "SteamRip",
+      "description": "Acción y venganza en la Nueva Orleans de los años 60.",
+      "links": [
+        "https://tus_enlaces_aqui.com/mafia3_part1"
+      ]
+    },
+    {
+      "name": "The Last of Us Part I",
+      "version": "v1.0",
+      "source": "SteamRip",
+      "description": "Remake del clásico postapocalíptico de Naughty Dog.",
+      "links": [
+        "https://tus_enlaces_aqui.com/tlou1_part1"
+      ]
+    },
+    {
+      "name": "The Last of Us Part II",
+      "version": "v1.0",
+      "source": "SteamRip",
+      "description": "La secuela del aclamado juego de acción y drama de Naughty Dog.",
+      "links": [
+        "https://tus_enlaces_aqui.com/tlou2_part1"
+      ]
+    }
+  ]
+}
